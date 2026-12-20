@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+rapidfuzz
+streamlit
+pandera
+great-expectations
+ydata-profiling
+pyod
+plotly
+setuptools
